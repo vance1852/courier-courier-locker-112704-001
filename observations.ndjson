@@ -1,0 +1,27 @@
+{"seq": 1, "device": "desk", "kind": "book", "at": 0, "rental": "S7", "item": "K7", "cell": "A"}
+{"seq": 2, "device": "cab", "kind": "door", "at": 1, "cell": "A", "action": "x1", "state": "open"}
+{"seq": 3, "device": "cab", "kind": "tag", "at": 3, "cell": "A", "action": "x1", "item": "K7"}
+{"seq": 4, "device": "cab", "kind": "mass", "at": 3, "through": 5, "cell": "A", "action": "x1", "kg": 4}
+{"seq": 5, "device": "cab", "kind": "door", "at": 6, "cell": "A", "action": "x1", "state": "locked"}
+{"seq": 6, "device": "desk", "kind": "ticket", "at": 8, "rental": "S7", "token": "H2", "expires": 188}
+{"seq": 7, "device": "desk", "kind": "move", "at": 15, "rental": "S7", "source": "A", "target": "B", "ref": "move-4"}
+{"seq": 8, "device": "cab", "kind": "door", "at": 16, "cell": "A", "action": "x2", "state": "open"}
+{"seq": 9, "device": "cab", "kind": "mass", "at": 17, "through": 19, "cell": "A", "action": "x2", "kg": 0}
+{"seq": 10, "device": "cab", "kind": "door", "at": 20, "cell": "A", "action": "x2", "state": "locked"}
+{"seq": 11, "device": "cab", "kind": "link", "at": 21, "cell": "B", "up": false}
+{"seq": 12, "device": "desk", "kind": "pickup", "at": 22, "token": "H2", "cell": "A"}
+{"seq": 13, "device": "desk", "kind": "pickup", "at": 23, "token": "H2", "cell": "B"}
+{"seq": 14, "device": "desk", "kind": "book", "at": 25, "rental": "S9", "item": "K9", "cell": "A"}
+{"seq": 15, "device": "cab", "kind": "door", "at": 29, "cell": "B", "action": "x2", "state": "open"}
+{"seq": 16, "device": "cab", "kind": "tag", "at": 30, "cell": "B", "action": "x2", "item": "K7"}
+{"seq": 17, "device": "cab", "kind": "mass", "at": 30, "through": 33, "cell": "B", "action": "x2", "kg": 4.1}
+{"seq": 18, "device": "cab", "kind": "door", "at": 34, "cell": "B", "action": "x2", "state": "locked"}
+{"seq": 19, "device": "cab", "kind": "door", "at": 35, "cell": "A", "action": "x3", "state": "open"}
+{"seq": 20, "device": "cab", "kind": "tag", "at": 36, "cell": "A", "action": "x3", "item": "K9"}
+{"seq": 21, "device": "cab", "kind": "mass", "at": 36, "through": 38, "cell": "A", "action": "x3", "kg": 2}
+{"seq": 22, "device": "cab", "kind": "door", "at": 39, "cell": "A", "action": "x3", "state": "locked"}
+{"seq": 23, "device": "desk", "kind": "pickup", "at": 40, "token": "H2", "cell": "B"}
+{"seq": 24, "device": "cab", "kind": "door", "at": 41, "cell": "B", "action": "x4", "state": "open"}
+{"seq": 25, "device": "cab", "kind": "mass", "at": 42, "through": 44, "cell": "B", "action": "x4", "kg": 0}
+{"seq": 26, "device": "cab", "kind": "door", "at": 45, "cell": "B", "action": "x4", "state": "locked"}
+{"seq": 27, "device": "cab", "kind": "tag", "at": 18, "arrived": 46, "cell": "A", "action": "x2", "item": "K7"}

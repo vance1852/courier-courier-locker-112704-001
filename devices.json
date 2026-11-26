@@ -1,0 +1,23 @@
+{
+  "cab": {
+    "cells": {
+      "A": {
+        "size": 30
+      },
+      "B": {
+        "size": 45
+      },
+      "C": {
+        "size": 45
+      }
+    },
+    "weight_error_kg": 0.15,
+    "hold_s": 2
+  },
+  "desk": {
+    "kind": "terminal"
+  },
+  "carry": {
+    "kind": "operator"
+  }
+}
